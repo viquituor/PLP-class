@@ -1,0 +1,16 @@
+{
+    "pessoas": [
+        {
+            "nome": "mario da silva",
+            "idade": 28
+        },
+        {
+            "nome": "maria da silva",
+            "idade": 32
+        },
+        {
+            "nome": "josé da silva",
+            "idade": 20
+        }
+    ]
+}
